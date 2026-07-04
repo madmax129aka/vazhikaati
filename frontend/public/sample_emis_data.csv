@@ -1,0 +1,31 @@
+RollNo,StudentName,StudentNameTamil,Gender,Class,Section,Age,Community,FirstGenLearner,DistanceKm,Siblings,AttendancePercent,PrevAttendancePercent,Term1Marks,Term2Marks,CurrentMarks,FeeStatus,MonthsFeeDue,Scholarship,MidDayMeal,ParentOccupation
+1001,Karthik Raja,கார்த்திக் ராஜா,Male,8,A,13,SC,Yes,4.5,2,42,68,45,30,22,Unpaid,4,No,No,Daily wage labourer
+1002,Muthu Selvan,முத்து செல்வன்,Male,9,B,14,ST,Yes,6.2,4,38,55,30,22,18,Unpaid,5,No,No,Construction worker
+1003,Kalaivani M,கலைவாணி மு,Female,7,A,12,MBC,No,3.0,1,45,45,40,32,25,Unpaid,3,No,No,Farmer
+1004,Vignesh Kumar,விக்னேஷ் குமார்,Male,8,B,13,OBC,No,2.5,2,60,65,45,42,40,Partial,1,No,No,Auto driver
+1005,Priya Dharshini,பிரியா தர்ஷினி,Female,9,A,14,General,Yes,1.8,2,55,70,50,45,42,Paid,0,Yes,No,Tailor
+1006,Senthil Nathan,செந்தில் நாதன்,Male,6,A,11,SC,No,5.0,3,63,63,52,50,50,Unpaid,2,No,No,Mason
+1007,Deepa Rani,தீபா ராணி,Female,7,B,12,MBC,No,3.5,2,52,78,48,46,44,Unpaid,1,No,Yes,Domestic worker
+1008,Elango Perumal,இளங்கோ பெருமாள்,Male,9,A,14,OBC,Yes,4.2,1,68,90,44,40,38,Paid,0,No,No,Weaver
+1009,Sangeetha Devi,சங்கீதா தேவி,Female,6,A,11,General,Yes,2.0,1,58,58,38,35,33,Partial,1,No,No,Fisherman
+1010,Manikandan S,மணிகண்டன் ச,Male,8,B,13,ST,No,3.8,2,64,64,50,49,48,Unpaid,4,No,No,Shop owner
+1011,Ramesh Babu,ரமேஷ் பாபு,Male,8,A,13,OBC,Yes,6.0,1,72,75,58,56,55,Paid,0,No,Yes,Farmer
+1012,Saranya K,சரண்யா க,Female,6,B,11,MBC,No,3.0,4,70,72,60,59,58,Partial,1,No,Yes,Tailor
+1013,Vijay Anand,விஜய் ஆனந்த்,Male,7,A,12,General,No,2.5,2,74,74,52,51,50,Paid,0,No,No,Auto driver
+1014,Kavitha Rani,கவிதா ராணி,Female,9,B,14,SC,No,4.5,2,68,80,55,54,52,Unpaid,1,No,Yes,Daily wage labourer
+1015,Balaji Murugan,பாலாஜி முருகன்,Male,6,A,11,OBC,Yes,1.5,1,71,71,60,60,59,Paid,0,No,No,Mason
+1016,Nithya Sri,நித்யா ஸ்ரீ,Female,7,A,12,MBC,Yes,2.8,2,66,66,50,49,48,Partial,1,No,Yes,Weaver
+1017,Revathi Amma,ரேவதி அம்மா,Female,9,A,14,General,No,3.2,2,73,73,58,57,56,Paid,0,No,No,Shop owner
+1018,Dinesh Kumar,தினேஷ் குமார்,Male,8,B,13,SC,No,4.0,1,69,85,55,54,53,Paid,0,No,Yes,Construction worker
+1019,Anitha Bai,அனிதா பாய்,Female,6,B,11,OBC,No,2.2,1,66,66,44,44,44,Paid,0,No,Yes,Domestic worker
+1020,Gowri Shankar,கௌரி சங்கர்,Male,7,A,12,MBC,No,1.9,2,70,70,59,58,57,Unpaid,2,No,Yes,Farmer
+1021,Suresh Babu,சுரேஷ் பாபு,Male,9,A,14,General,No,2.0,1,92,92,76,75,75,Paid,0,Yes,Yes,Shop owner
+1022,Lakshmi Priya,லட்சுமி பிரியா,Female,6,A,11,OBC,No,1.5,1,88,88,68,68,68,Paid,0,No,Yes,Tailor
+1023,Arun Prakash,அருண் பிரகாஷ்,Male,8,B,13,MBC,No,2.2,1,95,95,80,80,80,Paid,0,No,Yes,Farmer
+1024,Divya Sri,திவ்யா ஸ்ரீ,Female,7,A,12,General,Yes,3.5,1,90,90,72,72,72,Paid,0,No,Yes,Auto driver
+1025,Meena Kumari,மீனா குமாரி,Female,6,B,11,SC,No,6.0,2,87,87,65,65,65,Paid,0,Yes,Yes,Weaver
+1026,Pandi Selvam,பாண்டி செல்வம்,Male,9,B,14,OBC,No,2.0,4,93,93,78,78,78,Paid,0,No,Yes,Mason
+1027,Selvi Nachiyar,செல்வி நாச்சியார்,Female,8,A,13,MBC,No,1.2,1,89,89,70,70,70,Paid,0,No,Yes,Fisherman
+1028,Raja Mohan,ராஜா மோகன்,Male,7,B,12,General,No,3.0,1,91,91,66,66,66,Partial,1,No,Yes,Construction worker
+1029,Kavya Lakshmi,காவ்யா லட்சுமி,Female,9,A,14,SC,No,2.5,1,86,86,63,63,63,Paid,0,Yes,Yes,Domestic worker
+1030,Sivakumar Raj,சிவகுமார் ராஜ்,Male,6,A,11,OBC,No,1.8,1,94,94,82,82,82,Paid,0,No,Yes,Farmer
